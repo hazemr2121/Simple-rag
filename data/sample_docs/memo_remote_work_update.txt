@@ -1,0 +1,35 @@
+MEMO: CHANGES TO REMOTE WORK AND PTO
+From: Dana Okafor, Head of People
+To: All Larkspur Labs employees
+Date: August 4, 2026
+
+Hello everyone,
+
+After the employee survey in June, we are making two changes to the policies
+in the Employee Handbook (version 4.1). These changes take effect on
+September 1, 2026, and replace the matching sections of the handbook.
+
+1. MORE REMOTE DAYS
+
+From September 1, employees may work remotely up to 4 days per week,
+instead of 3. We ask every team to choose one shared "anchor day" each week
+when everyone comes to the office. Tuesday is recommended, but each team can
+choose its own.
+
+Hardware lab staff are still not eligible for remote work.
+
+2. PTO CARRY-OVER
+
+From the end of 2026, you may carry over up to 8 unused PTO days into the
+next year, instead of 5. Carried-over days must now be used by June 30 of
+the following year, instead of March 31.
+
+The total number of PTO days per year stays the same: 22 days.
+
+The handbook will be updated to version 4.2 later this year. Until then,
+this memo is the official policy for the two topics above.
+
+If you have questions, ask in #ask-hr.
+
+Thanks,
+Dana

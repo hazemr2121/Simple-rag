@@ -1,0 +1,66 @@
+INCIDENT REPORT: OVERWATERING AFTER FIRMWARE 3.2
+Incident ID: INC-2026-014
+Status: Resolved
+Report written by: Tomás Reyes, Firmware Engineering Lead
+Date of report: March 24, 2026
+
+SUMMARY
+
+On March 9, 2026, Larkspur Labs released Fern firmware version 3.2. After
+the update, some Fern robots watered plants far more than they should have.
+A total of 1,840 robots were affected, out of about 52,000 robots that
+installed version 3.2. We stopped the rollout on March 12 and released the
+fix, version 3.2.1, on March 14.
+
+IMPACT
+
+- 1,840 robots overwatered plants for between 1 and 4 days.
+- 312 customers reported damaged or dead plants.
+- 27 customers reported water on their floors.
+- Customers were offered a $50 credit toward replacement plants. 290 of them
+  accepted it.
+
+TIMELINE (all times Pacific)
+
+- March 9, 02:00: Firmware 3.2 begins rolling out to 10 percent of robots.
+- March 10, 02:00: Rollout expanded to 100 percent, because no problems had
+  been reported.
+- March 11, 09:30: Support sees a rise in "plant too wet" complaints.
+- March 11, 16:00: Firmware team confirms a pattern: all affected robots use
+  soil probes made in batch B7.
+- March 12, 08:00: Rollout of 3.2 paused. A server-side setting reduces
+  watering amounts by 50 percent on all robots running 3.2.
+- March 14, 14:00: Firmware 3.2.1 released with the fix.
+- March 16: All affected robots confirmed updated to 3.2.1.
+
+ROOT CAUSE
+
+Firmware 3.2 included a new soil moisture calibration formula. The formula
+was tested with probes from batches B5 and B6. Probes from batch B7 use a
+slightly different sensor chip, which reports lower moisture values. With
+the new formula, robots with B7 probes believed the soil was dry when it was
+actually wet, so they kept watering.
+
+The test lab did not have any B7 probes, so the problem was not found before
+release.
+
+WHAT WENT WELL
+
+- The server-side watering limit reduced damage within 1 hour of the
+  decision to use it.
+- Support identified the pattern quickly from customer reports.
+
+WHAT WENT WRONG
+
+- The rollout went from 10 percent to 100 percent after only 24 hours.
+- Test hardware did not match the hardware customers have.
+
+ACTIONS
+
+1. The test lab now keeps probes from every production batch. (Done)
+2. Firmware rollouts now go 1 percent, then 10 percent, then 50 percent,
+   then 100 percent, with at least 72 hours between steps. (Done)
+3. Fern now refuses to water a plant more than twice in 24 hours unless the
+   user approves it in the app. (Released in firmware 3.3, June 2026)
+4. Probe batch number is now reported in diagnostics, so problems can be
+   linked to batches faster. (Done)

@@ -1,0 +1,77 @@
+LARKSPUR LABS EXPENSE POLICY
+Version 2.3, effective March 1, 2026
+Owner: Finance team
+
+PURPOSE
+
+This policy explains which work expenses Larkspur Labs will reimburse, the
+limits that apply, and how to claim them. The goal is simple: spend company
+money as carefully as you would spend your own.
+
+1. HOW TO SUBMIT AN EXPENSE
+
+All expenses are submitted in the expense tool, Ledgerly. Each claim needs:
+- the date and amount
+- a short business reason
+- a receipt, for any single expense of $25 or more
+
+Claims must be submitted within 30 days of the expense. Claims submitted
+later than 60 days will not be reimbursed, except in cases approved by the
+Finance Director.
+
+Approved expenses are paid with the next payroll run, which happens on the
+15th and the last working day of each month.
+
+2. APPROVALS
+
+- Under $500: approved by your direct manager.
+- $500 to $2,000: approved by your department director.
+- Over $2,000: approved by the Finance Director, Marcus Feld, before the
+  money is spent.
+
+Splitting one purchase into several smaller claims to avoid an approval
+level is not allowed and may lead to disciplinary action.
+
+3. TRAVEL
+
+Flights: Book economy class. Premium economy is allowed for flights longer
+than 6 hours. Business class is never reimbursed unless approved in advance
+by the Finance Director for medical reasons.
+
+Book flights at least 14 days before travel where possible. Book through the
+company travel portal so that trips are covered by our travel insurance.
+
+Hotels: Up to $220 per night in most cities. In New York, San Francisco,
+London, and Tokyo the limit is $320 per night.
+
+Ground transport: Public transport, taxis, and ride-share services are all
+reimbursed. Car rentals need manager approval. Personal car use is
+reimbursed at $0.67 per mile.
+
+4. MEALS
+
+Daily meal limits while traveling:
+- Domestic travel (within the United States): $45 per day
+- International travel: $60 per day
+
+Alcohol is not reimbursed, except at client dinners approved in advance by a
+director. Team meals for celebrations are paid from the team budget, not as
+individual expenses.
+
+5. NOT REIMBURSED
+
+- Personal entertainment, such as movies or in-flight Wi-Fi for personal use
+- Traffic or parking fines
+- Upgrades to seats, rooms, or rental cars
+- Gifts for coworkers
+- Expenses for a spouse, partner, or family member who travels with you
+
+6. COMPANY CARDS
+
+Employees who travel more than 4 times per year may request a company card.
+Company card spending follows the same limits as this policy. Receipts for
+company card purchases must be uploaded to Ledgerly within 7 days.
+
+7. QUESTIONS
+
+Email finance@larkspur.example or ask in the #ask-finance channel.

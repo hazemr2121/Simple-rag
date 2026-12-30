@@ -1,0 +1,70 @@
+FERN CUSTOMER SUPPORT: FREQUENTLY ASKED QUESTIONS
+Last updated: October 2026
+
+WARRANTY AND RETURNS
+
+Q: How long is Fern's warranty?
+A: Fern comes with a 2-year limited warranty from the date of delivery. It
+covers manufacturing defects and battery failure. It does not cover water
+damage caused by putting fertilizer or other liquids in the tank, or damage
+from drops.
+
+Q: Can I return Fern if I don't like it?
+A: Yes. You can return Fern within 45 days of delivery for a full refund,
+as long as you include the dock and all accessories. Return shipping is free
+in the countries where we sell Fern.
+
+Q: Can I buy an extended warranty?
+A: Yes. "Fern Care+" extends the warranty to 4 years in total and adds
+accidental damage cover for one claim per year. It costs $49 per year and
+must be bought within 60 days of delivery.
+
+SHIPPING
+
+Q: Which countries do you ship to?
+A: We currently ship Fern to the United States, Canada, the United Kingdom,
+Ireland, Germany, the Netherlands, and Australia. We plan to add Japan in
+2027.
+
+Q: How long does delivery take?
+A: Delivery takes 3 to 5 working days in the United States and Canada, and
+5 to 8 working days in all other countries.
+
+PRICING
+
+Q: How much does Fern cost?
+A: Fern costs $349 in the United States. The price includes the robot, the
+dock, one soil probe, and a power adapter.
+
+Q: Is there a subscription?
+A: No subscription is needed. The Fern app, daily plant reports, and
+firmware updates are free. Fern Care+ is optional.
+
+Q: How much do spare parts cost?
+A: A replacement soil probe (FRN-P14) costs $19. A spare water tank costs
+$25. A replacement battery costs $59 and can be fitted at home with a
+screwdriver.
+
+USING FERN
+
+Q: Can one Fern look after plants on two floors?
+A: No. Fern cannot climb stairs. Each floor needs its own Fern, but several
+Ferns can share one account in the app.
+
+Q: Does Fern work with outdoor plants?
+A: No. Fern is designed for indoor use only and is not waterproof.
+
+Q: Does Fern know how much water each plant needs?
+A: Yes. Fern uses the plant species and the soil moisture reading to decide
+how much to water. Make sure the species is correct in the app.
+
+Q: Can I use Fern with a smart speaker?
+A: Yes. Fern works with the major smart home platforms. You can ask for the
+water tank level or tell Fern to start a watering round.
+
+CONTACTING SUPPORT
+
+Q: How do I contact support?
+A: Use the chat in the Fern app, or email support@fern.example. Support is
+available Monday to Friday, 08:00 to 20:00 Pacific Time. We aim to reply to
+every email within 1 working day.

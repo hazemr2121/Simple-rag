@@ -1,0 +1,78 @@
+LARKSPUR LABS IT SECURITY POLICY
+Version 3.0, effective February 1, 2026
+Owner: Security team, led by Priya Raman
+
+This policy applies to every employee, contractor, and intern who uses a
+Larkspur Labs device or account.
+
+1. PASSWORDS AND SIGN-IN
+
+- Passwords must be at least 14 characters long.
+- Use the company password manager, Vaultline, to generate and store
+  passwords. Do not reuse your work password anywhere else.
+- Multi-factor authentication (MFA) is required on every company account.
+  Use the authenticator app or a hardware security key. SMS codes are not
+  allowed for MFA, because they can be intercepted.
+- Passwords do not expire on a schedule. Change your password immediately
+  if you think it has been exposed.
+
+2. DEVICES
+
+- All company laptops must use full-disk encryption. IT enables this before
+  handing over a new laptop. Do not turn it off.
+- Screens must lock automatically after 5 minutes of inactivity.
+- Operating system updates must be installed within 7 days of release.
+  Critical security updates must be installed within 48 hours.
+- Personal devices may be used for email and chat only, and only through the
+  official apps with the company device profile installed.
+
+3. LOST OR STOLEN DEVICES
+
+Report a lost or stolen device to the IT helpdesk (extension 4410, or
+it-help@larkspur.example) within 24 hours. IT will remotely lock and wipe
+the device. You will not be blamed for reporting a loss. You may be held
+responsible if you do not report it.
+
+4. PHISHING AND SUSPICIOUS MESSAGES
+
+If you receive a suspicious email, message, or phone call:
+1. Do not click any links or open attachments.
+2. Forward the email to security@larkspur.example, or use the "Report
+   phishing" button in your mail client.
+3. If you already clicked a link or entered your password, report it within
+   1 hour and change your password.
+
+Larkspur Labs runs a phishing simulation every quarter. Employees who click
+a simulated phishing link are asked to complete a 15-minute training course.
+
+5. NETWORK ACCESS
+
+- Use the company VPN whenever you access internal systems from outside the
+  office, including from home.
+- Public Wi-Fi is allowed only with the VPN turned on.
+- The office guest Wi-Fi network, "Larkspur-Guest", is for visitors only and
+  cannot reach internal systems.
+
+6. DATA CLASSIFICATION
+
+We use three data levels:
+- Public: anything already published, such as the Fern product website.
+- Internal: most day-to-day documents. Share only with employees.
+- Restricted: customer personal data, source code, firmware signing keys,
+  and financial records. Access is granted per person and logged.
+
+Restricted data must never be copied to personal devices, personal cloud
+storage, or AI tools that are not approved by the Security team.
+
+7. FIRMWARE SIGNING KEYS
+
+Fern firmware is signed before release. The signing keys are stored in a
+hardware security module (HSM) in the Portland office. Only 3 named
+engineers can request a signing operation, and each request needs approval
+from a second engineer.
+
+8. BREAKING THIS POLICY
+
+Breaking this policy may lead to loss of system access and disciplinary
+action. If you are unsure whether something is allowed, ask in the
+#ask-security channel before you do it.

@@ -1,0 +1,82 @@
+FERN PLANT-CARE ROBOT: USER MANUAL
+Model FRN-200, firmware 3.2.1 and later
+Larkspur Labs, Portland, Oregon
+
+1. WHAT FERN DOES
+
+Fern is a small wheeled robot that looks after indoor plants. It moves
+between your plants, checks each one with its soil and light sensors, waters
+plants that need it, and sends a daily plant report to the Fern app.
+
+2. SPECIFICATIONS
+
+- Size: 28 cm tall, 22 cm wide
+- Weight: 2.4 kg with an empty water tank
+- Water tank: 1.2 liters, enough for about 15 medium plants
+- Battery: up to 9 hours per charge. A full charge takes 2.5 hours.
+- Maximum plants per robot: 40
+- Sensors: soil moisture probe, light sensor, temperature and humidity
+  sensor, front camera for plant identification
+- Connectivity: Wi-Fi 2.4 GHz and 5 GHz, Bluetooth for first-time setup
+- Climbing: Fern can cross thresholds up to 1.5 cm high. It cannot use
+  stairs.
+
+3. FIRST-TIME SETUP
+
+1. Charge Fern on its dock for at least 1 hour before first use.
+2. Install the Fern app and create an account.
+3. Hold the top button for 5 seconds until the light ring pulses blue.
+4. Follow the app to connect Fern to your Wi-Fi.
+5. Walk Fern to each plant using the app's "Teach a route" mode. Fern takes
+   a photo of each plant and suggests a species. Correct the species in the
+   app if the suggestion is wrong, because watering amounts depend on it.
+
+4. LIGHT RING COLORS
+
+- Solid green: working normally
+- Pulsing blue: in setup mode
+- Solid yellow: water tank is low
+- Pulsing yellow: battery below 15 percent, returning to dock
+- Solid red: an error. Check the Fern app for the error code.
+
+5. ERROR CODES
+
+- E01: Water tank empty. Refill the tank.
+- E02: Wheel blocked. Remove the obstacle or hair from the wheels.
+- E03: Soil probe dirty or damaged. Wipe the probe with a damp cloth. If the
+  error continues, replace the probe (part number FRN-P14).
+- E04: Cannot find the dock. Make sure the dock is plugged in and has 50 cm
+  of clear space on each side.
+- E05: Wi-Fi connection lost. Fern keeps watering on its last schedule and
+  uploads reports when it reconnects.
+- E06: Firmware update failed. Fern rolls back to the previous version
+  automatically. Try the update again from the app.
+- E07: Tilt detected. Fern has been lifted or has tipped over. Place it on a
+  flat floor and press the top button.
+
+6. RESETTING FERN
+
+Soft reset: hold the top button for 10 seconds. This restarts Fern and keeps
+your plants and settings.
+
+Factory reset: hold the top button and the rear button together for 20
+seconds. This erases all plants, routes, and Wi-Fi settings. Use it before
+giving Fern to someone else.
+
+7. FIRMWARE UPDATES
+
+Fern checks for updates every night at 02:00 while it is docked. Updates
+install automatically unless you turn off "Automatic updates" in the app.
+An update takes about 10 minutes, and Fern will not water plants during it.
+
+8. CARE AND CLEANING
+
+- Empty and rinse the water tank every 2 weeks to prevent algae.
+- Use tap or filtered water only. Do not add fertilizer to the tank; it
+  clogs the pump. Use the app's fertilizer reminders instead.
+- Clean the camera lens with a dry microfiber cloth once a month.
+
+9. SAFETY
+
+Keep Fern away from pools, bathtubs, and open flames. Do not let children
+ride on Fern. Fern is not waterproof; do not use it outdoors.

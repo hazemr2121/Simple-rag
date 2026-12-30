@@ -1,0 +1,13 @@
+# Secrets: never commit your API key
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated FAISS index (rebuilt from your documents)
+faiss_index/
+
+# Python cache
+__pycache__/
+*.pyc

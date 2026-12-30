@@ -1,0 +1,89 @@
+TEST QUESTIONS FOR THE LARKSPUR LABS DOCUMENTS
+=============================================
+Keep this file OUTSIDE data/sample_docs/, so the answers never get indexed.
+
+Larkspur Labs and Fern are made up, so the LLM cannot know these answers
+from its training data. A correct answer means retrieval worked.
+
+Run with --debug to see which chunks were retrieved for each question.
+
+
+EASY: the answer is in one place
+--------------------------------
+1. How many PTO days do employees get per year?
+   Answer: 22 days.                                Source: employee_handbook.txt
+
+2. What is the daily meal limit for international travel?
+   Answer: $60 per day.                            Source: expense_policy.txt
+
+3. How long does Fern's battery last?
+   Answer: Up to 9 hours per charge.               Source: fern_product_manual.txt
+
+4. What does error code E04 mean?
+   Answer: Fern cannot find its dock.              Source: fern_product_manual.txt
+
+5. How many robots were affected by the overwatering incident?
+   Answer: 1,840.                                  Source: incident_report_2026_03_overwatering.txt
+
+
+EXACT TERMS: embeddings often struggle with codes and part numbers
+------------------------------------------------------------------
+6. What is part FRN-P14 and how much does it cost?
+   Answer: The replacement soil probe, $19.        Sources: manual + support FAQ
+
+7. What is the incident ID for the firmware 3.2 problem?
+   Answer: INC-2026-014.                           Source: incident report
+
+8. What phone extension is the IT helpdesk?
+   Answer: 4410.                                   Sources: handbook + IT policy
+
+
+TWO DOCUMENTS: the answer needs chunks from different files
+-----------------------------------------------------------
+9. If my Fern shows E03, which part do I need and what will it cost?
+   Answer: Soil probe FRN-P14, $19.                Sources: manual + support FAQ
+
+10. Who approves an $800 conference ticket from my learning budget?
+    Answer: Over $500, so manager approval under the learning budget rules,
+    and $500-$2,000 needs department director approval under the expense
+    policy.                                        Sources: handbook + expense policy
+
+
+CONFLICTING DOCUMENTS: the memo replaces part of the handbook
+-------------------------------------------------------------
+11. How many days per week can I work remotely?
+    Answer: 4 days, from September 1, 2026 (the handbook's 3 days is out of
+    date).                                         Sources: memo (and handbook)
+
+12. How many PTO days can I carry over, and by when must I use them?
+    Answer: Up to 8 days, used by June 30 (changed from 5 days / March 31).
+                                                   Sources: memo (and handbook)
+
+    These two are the hardest. If only the handbook chunk is retrieved, the
+    answer will be confidently wrong. Watch what --debug shows.
+
+
+WHY / HOW: needs a longer explanation
+-------------------------------------
+13. Why did Fern robots overwater plants in March 2026?
+    Answer: Firmware 3.2's new moisture calibration was only tested on probe
+    batches B5 and B6. Batch B7 probes read lower, so robots thought wet
+    soil was dry.                                  Source: incident report
+
+14. Why are SMS codes not allowed for MFA?
+    Answer: They can be intercepted.               Source: IT security policy
+
+
+NOT IN THE DOCUMENTS: the right answer is "I don't know"
+--------------------------------------------------------
+15. What is Larkspur Labs' annual revenue?
+    Expected: "I don't know based on the provided documents."
+
+16. Does Fern work with plants on a balcony?
+    Expected: No. It is indoor only and not waterproof. (A trick question:
+    the answer exists, but the word "balcony" doesn't.)
+
+17. What is the capital of France?
+    Expected: "I don't know based on the provided documents." If it answers
+    "Paris", the model is ignoring the instructions and using its own
+    knowledge.

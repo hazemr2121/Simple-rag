@@ -1,0 +1,81 @@
+LARKSPUR LABS EMPLOYEE HANDBOOK
+Version 4.1, effective January 1, 2026
+
+Larkspur Labs is a robotics company based in Portland, Oregon. We design and
+build Fern, an indoor plant-care robot for homes and offices. This handbook
+explains the policies that apply to all full-time employees. Contractors
+should refer to their individual contracts.
+
+1. WORKING HOURS
+
+Our standard work week is 40 hours. Core collaboration hours are 10:00 to
+15:00 in your local time zone. Outside core hours, you may arrange your day
+as you like, as long as your team knows when you are available.
+
+Hardware lab staff work fixed shifts because the lab is staffed in two
+rotations: 07:00 to 15:30 and 13:00 to 21:30. Shift swaps must be approved
+by the lab manager at least 48 hours in advance.
+
+2. REMOTE WORK
+
+Employees may work remotely up to 3 days per week. Remote days must be
+agreed with your manager and recorded in the team calendar. Hardware lab
+staff are not eligible for remote work, because their work requires
+equipment that cannot leave the building.
+
+Employees working remotely must use the company VPN at all times when
+accessing internal systems. See the IT Security Policy for details.
+
+3. PAID TIME OFF (PTO)
+
+Full-time employees receive 22 days of paid time off per calendar year.
+PTO accrues monthly, at a rate of 22/12 days per month.
+
+You may carry over up to 5 unused PTO days into the next year. Carried-over
+days must be used by March 31 of the following year, or they are lost.
+
+PTO requests of 3 days or fewer need 1 week of notice. Requests of more than
+3 days need 3 weeks of notice. All requests are submitted in the HR portal,
+which we call "Burrow".
+
+4. SICK LEAVE
+
+Employees receive 10 paid sick days per year, separate from PTO. Sick days
+do not carry over. If you are sick for more than 3 consecutive working days,
+please provide a note from a medical professional to HR.
+
+5. PUBLIC HOLIDAYS
+
+Larkspur Labs observes 11 public holidays per year. The full list is
+published in Burrow each December for the following year. In addition, the
+office is closed between December 24 and January 1, and those days do not
+count against your PTO.
+
+6. PARENTAL LEAVE
+
+All employees who have worked at Larkspur Labs for at least 6 months are
+eligible for 16 weeks of fully paid parental leave. This applies equally to
+birth, adoption, and foster placement, and to all parents regardless of
+gender. Parental leave can be taken in up to two blocks within 12 months of
+the child's arrival.
+
+7. LEARNING BUDGET
+
+Each employee has an annual learning budget of $1,500 for courses, books,
+conferences, and certifications. Unused budget does not carry over.
+Requests above $500 for a single item need manager approval before purchase.
+Claim the learning budget through the normal expense process described in
+the Expense Policy.
+
+8. EQUIPMENT
+
+New employees receive a laptop of their choice from the approved list, plus
+a $400 one-time allowance for home office equipment such as a desk, chair,
+or monitor. Laptops are replaced every 3 years, or sooner if they fail.
+
+9. WHO TO CONTACT
+
+- HR questions: hr@larkspur.example, or the #ask-hr channel
+- IT problems: the IT helpdesk, extension 4410
+- Payroll: payroll@larkspur.example
+- Head of People: Dana Okafor
